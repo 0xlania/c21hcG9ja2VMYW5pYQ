@@ -12,62 +12,76 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Lania =====
-[1]Lania       |08:23:59 | 29-11-2026| login OK @laniaardila | score=3560 rank=2228
-[1]Lania       |08:23:59 | 29-11-2026| serverTime=2026-11-29T08:23:58.000Z local=2026-11-29T08:23:59.149Z
+[1]Lania       |09:34:14 | 30-11-2026| login OK @laniaardila | score=3610 rank=2199
+[1]Lania       |09:34:14 | 30-11-2026| serverTime=2026-11-30T09:34:14.000Z local=2026-11-30T09:34:14.784Z
 --> [1]Lania menjalankan: Claim Daily
-[1]Lania       |08:24:00 | 29-11-2026| daily: OK +10 poin score=3570
---> [1]Lania menjalankan: Auto All Tasks (4 pending)
-[1]Lania       |08:24:02 | 29-11-2026| [1/4] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/laniaardila/status/2126954966310622264
-[1]Lania       |08:24:02 | 29-11-2026| delay 10s...
-[1]Lania       |08:24:14 | 29-11-2026| [2/4] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/laniaardila/status/2126954940033201962
-[1]Lania       |08:24:14 | 29-11-2026| delay 10s...
-[1]Lania       |08:24:26 | 29-11-2026| [3/4] 70909bab (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/laniaardila/status/2126954945723083097
-[1]Lania       |08:24:26 | 29-11-2026| delay 10s...
-[1]Lania       |08:24:38 | 29-11-2026| [4/4] 3f5ce0b6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/laniaardila/status/2126954924845059111
-[1]Lania       |08:24:38 | 29-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Lania       |08:24:39 | 29-11-2026| [1/1] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2126948936204362 | proof=https://x.com/laniaardila/status/2126955121275973021
+[1]Lania       |09:34:16 | 30-11-2026| daily: OK +10 poin score=3620
+--> [1]Lania menjalankan: Auto All Tasks (11 pending)
+[1]Lania       |09:34:18 | 30-11-2026| [1/11] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/laniaardila/status/2127334856584372184
+[1]Lania       |09:34:18 | 30-11-2026| delay 10s...
+[1]Lania       |09:34:30 | 30-11-2026| [2/11] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/laniaardila/status/2127334864605335462
+[1]Lania       |09:34:30 | 30-11-2026| delay 10s...
+[1]Lania       |09:34:42 | 30-11-2026| [3/11] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/laniaardila/status/2127335234181032216
+[1]Lania       |09:34:42 | 30-11-2026| delay 10s...
+[1]Lania       |09:34:54 | 30-11-2026| [4/11] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/laniaardila/status/2127335185082375533
+[1]Lania       |09:34:54 | 30-11-2026| delay 10s...
+[1]Lania       |09:35:06 | 30-11-2026| [5/11] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/laniaardila/status/2127335202639421274
+[1]Lania       |09:35:06 | 30-11-2026| delay 10s...
+[1]Lania       |09:35:18 | 30-11-2026| [6/11] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/laniaardila/status/2127335295530076573
+[1]Lania       |09:35:18 | 30-11-2026| delay 10s...
+[1]Lania       |09:35:30 | 30-11-2026| [7/11] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212726875895595 | proof=https://x.com/laniaardila/status/2127335387760235006
+[1]Lania       |09:35:30 | 30-11-2026| delay 10s...
+[1]Lania       |09:35:47 | 30-11-2026| [8/11] 1a6f7aeb (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/laniaardila/status/2127335249546205378
+[1]Lania       |09:35:47 | 30-11-2026| delay 10s...
+[1]Lania       |09:35:59 | 30-11-2026| [9/11] fefd4300 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/laniaardila/status/2127335466721408180
+[1]Lania       |09:35:59 | 30-11-2026| delay 10s...
+[1]Lania       |09:36:14 | 30-11-2026| [10/11] cf66ed7b (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/laniaardila/status/2127335492664340363
+[1]Lania       |09:36:14 | 30-11-2026| delay 10s...
+[1]Lania       |09:36:30 | 30-11-2026| [11/11] 9e2b4046 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/laniaardila/status/2127335355871064643
+[1]Lania       |09:36:30 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Lania       |09:36:32 | 30-11-2026| [1/1] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"149030a6-7c70-40c9-ad9b-ba700713e0f4","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127268758955950 | proof=https://x.com/laniaardila/status/2127335368880191021
 --> [1]Lania menjalankan: Watch Anime
-[1]Lania       |08:24:40 | 29-11-2026| watch: semua video sudah completed
+[1]Lania       |09:36:33 | 30-11-2026| watch: semua video sudah completed
 --> [1]Lania menjalankan: Read Article
-[1]Lania       |08:24:41 | 29-11-2026| news: 35/35 artikel selesai dibaca
-[1]Lania       |08:24:42 | 29-11-2026| mint eligibility: {"userId":"2010524536819904512","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@laniaardila","status":"submitted","revision":"3fd8ad91-af94-4931-b517-edc6bb8495
-[1]Lania       |08:24:42 | 29-11-2026| news: semua artikel sudah dibaca
+[1]Lania       |09:36:35 | 30-11-2026| news: 35/35 artikel selesai dibaca
+[1]Lania       |09:36:36 | 30-11-2026| news: semua artikel sudah dibaca
 --> [1]Lania menjalankan: Quiz Anime
+[1]Lania       |09:36:38 | 30-11-2026| quiz ERROR: quizzes http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
 --> [1]Lania menjalankan: Music Missions (realtime, bisa lama!)
-[1]Lania       |08:24:43 | 29-11-2026| music: kedua misi sudah tercapai, stop
-[1]Lania       |08:24:43 | 29-11-2026| mission music-listens-10: sudah diklaim
-[1]Lania       |08:24:43 | 29-11-2026| mission music-minutes-30: sudah diklaim
-[1]Lania       |08:24:43 | 29-11-2026| mission anime-completed-3: sudah diklaim
+[1]Lania       |09:36:39 | 30-11-2026| music: kedua misi sudah tercapai, stop
+[1]Lania       |09:36:39 | 30-11-2026| mission music-listens-10: sudah diklaim
+[1]Lania       |09:36:39 | 30-11-2026| mission music-minutes-30: sudah diklaim
+[1]Lania       |09:36:39 | 30-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Lania menjalankan: Claim Missions
-[1]Lania       |08:24:43 | 29-11-2026| mission music-listens-10: sudah diklaim
-[1]Lania       |08:24:43 | 29-11-2026| mission music-minutes-30: sudah diklaim
-[1]Lania       |08:24:43 | 29-11-2026| mission anime-completed-3: sudah diklaim
+[1]Lania       |09:36:39 | 30-11-2026| mission music-listens-10: sudah diklaim
+[1]Lania       |09:36:39 | 30-11-2026| mission music-minutes-30: sudah diklaim
+[1]Lania       |09:36:39 | 30-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Lania menjalankan: Check Eligibility
 
 --- eligibility [1]Lania ---
-  @laniaardila | score=3560 rank=2228
-  tasks    [############--------] 6/10
+  @laniaardila | score=3610 rank=2199
+  tasks    [########------------] 8/19
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
-  quiz     [?]
+  quiz: ERROR quizzes http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
   watch    [####################] 22/17
   music    [#################---] 11/13
   artikel  [####################] 35/35
-  mint: requirementsMet=false mintOpen=false discord=true
+  mint: ERROR mint-eligibility http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
 
 --> [1]Lania menjalankan: Read Manga
-[1]Lania       |08:24:46 | 29-11-2026| manga: 0/13 chapter belum completed
+[1]Lania       |09:36:42 | 30-11-2026| manga ERROR: manga-history http 503: {"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
 --> [1]Lania menjalankan: Get Gift
-[1]Lania       |08:24:48 | 29-11-2026| gift: 3/12 belum diterima
-[1]Lania       |08:24:48 | 29-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Lania       |08:24:51 | 29-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Lania       |08:24:53 | 29-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lania       |09:36:45 | 30-11-2026| gift: 3/12 belum diterima
+[1]Lania       |09:36:46 | 30-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lania       |09:36:49 | 30-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lania       |09:36:53 | 30-11-2026| gift room-oshii-bottle-20261102: GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"}
 --> [1]Lania menjalankan: Setup Profile
-[1]Lania       |08:24:56 | 29-11-2026| profile: bio="https://x.com/laniaardila" fav=kagura rewardAt=1791694891
-[1]Lania       |08:24:56 | 29-11-2026| profile: bonus sudah diklaim, skip
+[1]Lania       |09:36:57 | 30-11-2026| profile: bio="https://x.com/laniaardila" fav=kagura rewardAt=1791694891
+[1]Lania       |09:36:57 | 30-11-2026| profile: bonus sudah diklaim, skip
 --> [1]Lania menjalankan: Bind Wallet
-[1]Lania       |08:24:56 | 29-11-2026| wallet: sudah terikat Gq5p8JjCxZ... (solana)
+[1]Lania       |09:36:57 | 30-11-2026| wallet: sudah terikat Gq5p8JjCxZ... (solana)
 
 == RINGKASAN ==
-- Lania: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Lania: daily=claimed | tasks OK 8/12 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/0 completed | gift 0/12 diterima | profile - | wallet bound
